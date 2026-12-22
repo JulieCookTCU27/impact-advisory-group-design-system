@@ -62,7 +62,7 @@ Cook Consulting Services, LLC is the house; each business below is its own brand
 | The Collective Space | Community and gathering brand | Palette, League Spartan, Quicksand, florals | Leads on black; script word in the logo |
 | Impact Advisory Group | Advisory practice | Palette, League Spartan, Quicksand, florals | Quietest of the set: ink and linen, one accent |
 | Red Tape Academy | Education DBA | Linen, peacock blue, sky blue, black, Quicksand, League Spartan labels | Adds civic red; Libre Baskerville headings; no florals |
-| Jules Studio | Handmade Etsy shop | Linen, black, Quicksand, League Spartan, line florals | Plum, rose and blush from the floral work |
+| Jules Studio | Custom event décor and professional templates | Linen, black, peacock blue, League Spartan, Quicksand, line florals | Adds a sketched flower in the logo; lavender and sky accents |
 
 Threads every brand keeps, so the family reads as one: the linen ground (`linen` #F1EFE7), black ink (`black` #101010), Quicksand for body copy, League Spartan somewhere in the hierarchy, wide-tracked lowercase or uppercase sub-lines (as in "a d v i s o r y   g r o u p"), square corners, and 1px hairline rules framing the page.
 
